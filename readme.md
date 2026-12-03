@@ -1,10 +1,7 @@
 ### Hi, I'm Sujay 👋
 
-
-I am a senior at UCLA majoring in Computer Engineering. 
-
-Over the last four years, I've had pleasure of leading [ ACM at UCLA](https://https://www.uclaacm.com/), and teaching Python in underserved schools in LA through [ACM TeachLA](https://https://teachla.uclaacm.com/). In my free time, I like to be outdoors and do [photography](https://https://www.sujayphotography.com/). 
-
-This summer, I'll be starting a new job as a data engineer at GoodRx. 
-
+I'm a data engineer at GoodRx. I studied Computer Engineering at UCLA, where I did research on multimodal AI for healthcare. I'm interested in data systems for AI, and AI for data systems.
+ 
+At UCLA, I led [ACM at UCLA](https://www.uclaacm.com/) and taught Python in LA schools through [TeachLA](https://teachla.uclaacm.com/). Outside work, I'm usually outdoors or doing [photography](https://www.sujayphotography.com/).
+ 
 Contact me: [Email](mailto:jainsujay@g.ucla.edu) | [LinkedIn ](https://www.linkedin.com/in/jainsujay/)
